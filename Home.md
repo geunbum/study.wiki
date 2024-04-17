@@ -12,6 +12,6 @@ Welcome to the study wiki!
 ### 용어 목록
 * 용어1
 * 용어2
-  *용어2-1
+  * 용어2-1
 # 문서링크
 [Test](https://gitghub.com/geunbum/study)
